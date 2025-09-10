@@ -1,0 +1,44 @@
+1. https://api.tochayan.in/products/add-products
+
+name, price, description and image
+
+
+
+
+
+2. https://api.tochayan.in/products/get-products
+
+
+
+
+
+
+3. https://api.tochayan.in/cart/add-cart
+
+token and productId
+
+
+
+
+
+
+4. https://api.tochayan.in/cart/update-quantity
+
+token, productId and quantity
+
+
+
+
+
+
+5. https://api.tochayan.in/cart/delete-product
+
+token and productId
+
+
+
+
+
+6. https://api.tochayan.in/cart/get-cart
+
+token
